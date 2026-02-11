@@ -38,8 +38,8 @@ const Index = () => {
       <PortfolioHeader />
       <main id="main" className="relative">
         {/* Hero */}
-        <section id="home" className="min-h-[85vh] flex flex-col justify-center px-4 sm:px-6 lg:px-10 pt-20 md:pt-16">
-          <div className="max-w-5xl mx-auto w-full space-y-8">
+        <section id="home" className="min-h-[65vh] md:min-h-[72vh] flex flex-col justify-center px-4 sm:px-6 lg:px-10 pt-12 md:pt-10">
+          <div className="max-w-5xl mx-auto w-full space-y-6 md:space-y-8">
             <Reveal delay={0}>
               <p className="text-[10px] md:text-xs tracking-[0.35em] text-text-muted uppercase">
                 Managing communities since — Y:2021

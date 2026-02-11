@@ -19,7 +19,7 @@ export function PortfolioHeader() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50">
-      <div className="mx-auto flex items-center justify-between px-6 md:px-10 py-6">
+      <div className="mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-10 py-4 sm:py-6">
         {/* Hamburger */}
         <div className="relative">
           <button
@@ -52,7 +52,7 @@ export function PortfolioHeader() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
                 transition={{ duration: 0.25, ease: "easeOut" }}
-                className="absolute left-0 mt-4 w-44 rounded-xl border border-border bg-background/95 backdrop-blur-md overflow-hidden"
+                className="absolute left-0 mt-3 w-[min(11rem,calc(100vw-2rem))] rounded-xl border border-border bg-background/95 backdrop-blur-md overflow-hidden"
               >
                 <ul className="py-2">
                   {nav.map((link, i) => (
@@ -98,7 +98,7 @@ export function PortfolioHeader() {
         {/* Theme toggle — sliding pill */}
         <button
           aria-label="Toggle theme"
-          className="relative flex h-7 w-12 items-center rounded-full border border-border bg-surface transition-colors"
+          className="relative flex h-8 w-12 items-center rounded-full border border-border bg-surface transition-colors"
           onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
         >
           <motion.span

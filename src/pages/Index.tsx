@@ -38,7 +38,7 @@ const Index = () => {
       <PortfolioHeader />
       <main id="main" className="relative">
         {/* Hero */}
-        <section id="home" className="min-h-[85vh] flex flex-col justify-center px-6 md:px-10 pt-16">
+        <section id="home" className="min-h-[85vh] flex flex-col justify-center px-4 sm:px-6 lg:px-10 pt-20 md:pt-16">
           <div className="max-w-5xl mx-auto w-full space-y-8">
             <Reveal delay={0}>
               <p className="text-[10px] md:text-xs tracking-[0.35em] text-text-muted uppercase">
@@ -47,7 +47,7 @@ const Index = () => {
             </Reveal>
 
             {/* WA [image] LE — always horizontal */}
-            <div className="flex items-center justify-center w-full gap-0 px-2 md:px-6">
+            <div className="flex items-center justify-center w-full gap-0 px-1 sm:px-2 md:px-6">
               <motion.span
                 className="font-heading font-black tracking-tighter leading-none bg-gradient-to-b from-foreground to-text-secondary bg-clip-text text-transparent"
                 style={{ fontSize: "clamp(5.5rem, 22vw, 16rem)" }}
@@ -82,7 +82,7 @@ const Index = () => {
             </div>
 
             <Reveal delay={0.6}>
-              <p className="text-base md:text-lg text-text-secondary max-w-xl leading-relaxed">
+              <p className="text-sm sm:text-base md:text-lg text-text-secondary max-w-xl leading-relaxed">
                 Community Lead with 4+ years creating safe, engaging, and
                 well-managed online spaces across web3.
               </p>
@@ -115,7 +115,7 @@ const Index = () => {
               <h2 className="section-title shrink-0">Projects</h2>
               <SectionLine />
             </div>
-            <div className="grid gap-4 grid-cols-2 md:grid-cols-3">
+            <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
               {projects.map((project, i) => (
                 <Reveal key={project.title} delay={i * 0.08}>
                   <a
@@ -170,23 +170,17 @@ const Index = () => {
         {/* Stats */}
         <section className="section">
           <div className="container-max">
-            <div className="flex flex-col md:flex-row md:items-center md:justify-center gap-0">
+            <div className="grid grid-cols-3 items-start">
               {[
                 { label: "Daily active moderation", value: "8+ hrs" },
                 { label: "Response time", value: "2 Mins" },
                 { label: "Positive feedback rate", value: "100%" },
               ].map((stat, i) => (
                 <Reveal key={stat.label} delay={i * 0.1}>
-                  <div className="flex items-center">
-                    {i > 0 && (
-                      <div className="hidden md:block w-px h-16 bg-border mx-10" />
-                    )}
-                    {i > 0 && (
-                      <div className="block md:hidden h-px w-16 bg-border mx-auto my-4" />
-                    )}
-                    <div className="text-center">
-                      <p className="text-4xl md:text-5xl font-heading font-bold text-foreground tracking-tight">{stat.value}</p>
-                      <p className="mt-3 text-xs text-text-muted tracking-wide uppercase">{stat.label}</p>
+                  <div className={`h-full ${i > 0 ? "border-l border-border" : ""}`}>
+                    <div className="text-center w-full px-2 sm:px-4 md:px-8">
+                      <p className="text-2xl sm:text-3xl md:text-5xl font-heading font-bold text-foreground tracking-tight">{stat.value}</p>
+                      <p className="mt-2 md:mt-3 text-[10px] md:text-xs text-text-muted tracking-wide uppercase leading-tight">{stat.label}</p>
                     </div>
                   </div>
                 </Reveal>
@@ -212,7 +206,7 @@ const Index = () => {
                       else rows[rows.length - 1].push(item);
                       return rows;
                     }, []).map((row, idx) => (
-                      <div key={`cap-${idx}`} className="grid grid-cols-2 gap-4 py-3 border-b border-border text-sm text-text-secondary">
+                      <div key={`cap-${idx}`} className="grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-4 py-3 border-b border-border text-sm text-text-secondary">
                         <span>{row[0]}</span>
                         <span>{row[1] ?? ""}</span>
                       </div>
@@ -229,7 +223,7 @@ const Index = () => {
                       else rows[rows.length - 1].push(item);
                       return rows;
                     }, []).map((row, idx) => (
-                      <div key={`tool-${idx}`} className="grid grid-cols-2 gap-4 py-3 border-b border-border text-sm text-text-secondary">
+                      <div key={`tool-${idx}`} className="grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-4 py-3 border-b border-border text-sm text-text-secondary">
                         <span>{row[0]}</span>
                         <span>{row[1] ?? ""}</span>
                       </div>
@@ -253,7 +247,7 @@ const Index = () => {
                 <h3 className="font-heading text-2xl md:text-3xl font-semibold text-foreground leading-tight">
                   Need a Community Lead?<br />Let's talk.
                 </h3>
-                <div className="flex flex-wrap gap-8 text-sm">
+                <div className="flex flex-wrap gap-4 sm:gap-8 text-sm">
                   <a className="link-underline inline-flex items-center gap-2" href="https://x.com/wale246?s=21" target="_blank" rel="noopener noreferrer">
                     <Twitter size={16} /> X / Twitter
                   </a>

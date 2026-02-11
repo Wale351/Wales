@@ -77,6 +77,12 @@ body {
   font-family: var(--font-body);
   line-height: 1.75;
   letter-spacing: -0.01em;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 ::selection {
@@ -85,11 +91,11 @@ body {
 
 /* Utility classes */
 .container-max {
-  @apply max-w-5xl mx-auto px-6 md:px-10;
+  @apply max-w-5xl mx-auto px-4 sm:px-6 lg:px-10;
 }
 
 .section {
-  @apply py-6 md:py-10;
+  @apply py-8 md:py-10;
 }
 
 .section-title {
